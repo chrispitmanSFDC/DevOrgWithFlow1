@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Technology_Areas__c</fullName>
+    <label>Technology Areas</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Artificial Intelligence/Machine Learning (with a special emphasis on &quot;Big Data&quot;)</fullName>
+                <default>false</default>
+                <label>Artificial Intelligence/Machine Learning (with a special emphasis on &quot;Big Data&quot;)</label>
+            </value>
+            <value>
+                <fullName>Cryptology (including blockchain technologies)</fullName>
+                <default>false</default>
+                <label>Cryptology (including blockchain technologies)</label>
+            </value>
+            <value>
+                <fullName>Materials Sciences and Microelectronics (including nanotechnology)</fullName>
+                <default>false</default>
+                <label>Materials Sciences and Microelectronics (including nanotechnology)</label>
+            </value>
+            <value>
+                <fullName>Autonomus Vehicles (special emphasis on micro-drones</fullName>
+                <default>false</default>
+                <label>Autonomus Vehicles (special emphasis on micro-drones</label>
+            </value>
+            <value>
+                <fullName>Biotechnology and Genetic Engineering</fullName>
+                <default>false</default>
+                <label>Biotechnology and Genetic Engineering</label>
+            </value>
+            <value>
+                <fullName>Advanced and Quantum Computing (especially as related to cryptology)</fullName>
+                <default>false</default>
+                <label>Advanced and Quantum Computing (especially as related to cryptology)</label>
+            </value>
+            <value>
+                <fullName>Next Generation Communications</fullName>
+                <default>false</default>
+                <label>Next Generation Communications</label>
+            </value>
+            <value>
+                <fullName>Next Generation Power</fullName>
+                <default>false</default>
+                <label>Next Generation Power</label>
+            </value>
+            <value>
+                <fullName>Financial Technologies</fullName>
+                <default>false</default>
+                <label>Financial Technologies</label>
+            </value>
+            <value>
+                <fullName>Emerging Disruptive Technology</fullName>
+                <default>false</default>
+                <label>Emerging Disruptive Technology</label>
+            </value>
+            <value>
+                <fullName>Space</fullName>
+                <default>false</default>
+                <label>Space</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

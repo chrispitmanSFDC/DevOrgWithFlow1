@@ -1,0 +1,6 @@
+@import 'c/cssLibrary';
+
+p{
+    font-size: xx-medium;
+    color: red;
+}

@@ -1,0 +1,20 @@
+{
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/.sfdx": true
+  },
+  "salesforce.einsteinForDevelopers.advanced": {
+    "preferredModelByFeature": {
+      "devAssistant": "SF Model",
+      "lwcTestGen": "SF Model",
+      "lwcOptimize": "SF Model",
+      "apexTestGen": "SF Model"
+    }
+  },
+  "salesforcedx-vscode-core.experimental.enableSourceTrackingForDeployAndRetrieve": false,
+  "salesforcedx-vscode-core.show-cli-success-msg": true,
+  "editor.cursorStyle": "block",
+  "workbench.colorTheme": "Visual Studio Dark",
+  "salesforcedx-vscode-soql.experimental.validateQueries": true
+}

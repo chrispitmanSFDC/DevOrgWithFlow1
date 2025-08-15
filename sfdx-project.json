@@ -1,0 +1,12 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ],
+  "name": "DevOrgWithFlow",
+  "namespace": "",
+  "sfdcLoginUrl": "https://myucedevorgcom-dev-ed.my.salesforce.com",
+  "sourceApiVersion": "63.0"
+}

@@ -1,0 +1,21 @@
+<!-- myPageTemplate.html -->
+<template>
+    <div class="slds-grid slds-wrap">
+        <!-- Header -->
+        <div class="slds-col slds-size_1-of-1">
+            <slot name="header">Default Header</slot>
+        </div>
+        <!-- Sidebar -->
+        <div class="slds-col slds-size_1-of-4">
+            <slot name="sidebar">Default Sidebar</slot>
+        </div>
+        <!-- Content -->
+        <div class="slds-col slds-size_3-of-4">
+            <slot name="content">Default Content</slot>
+        </div>
+        <!-- Footer -->
+        <div class="slds-col slds-size_1-of-1">
+            <slot name="footer">Default Footer</slot>
+        </div>
+    </div>
+</template>

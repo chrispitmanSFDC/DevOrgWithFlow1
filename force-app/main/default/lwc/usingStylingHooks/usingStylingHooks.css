@@ -1,0 +1,10 @@
+.myNewStyleForButton {
+    --slds-c-button-brand-color-backgroung: orange;
+    --slds-c-button-brand-color-border: orange;
+}
+
+.myNewStyleForBadge {
+    --slds-c-badge-color-background: green;
+    --slds-c-badge-text-color: white;
+
+}

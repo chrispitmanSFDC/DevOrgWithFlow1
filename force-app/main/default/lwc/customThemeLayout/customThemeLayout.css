@@ -1,0 +1,13 @@
+:host {
+  display: flex;
+  flex-flow: column;
+  height: 100%;
+}
+
+header {
+  min-height: 100px;
+}
+
+section {
+  min-height: calc(100vh);
+}

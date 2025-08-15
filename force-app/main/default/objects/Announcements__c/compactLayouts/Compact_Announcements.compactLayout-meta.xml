@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Compact_Announcements</fullName>
+    <fields>Name</fields>
+    <fields>Title__c</fields>
+    <label>Compact Announcements</label>
+</CompactLayout>
